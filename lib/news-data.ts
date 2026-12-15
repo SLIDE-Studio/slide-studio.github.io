@@ -5,11 +5,10 @@
 //   link?: optional external URL — renders as a "Link" icon link after the text
 //   paper?: optional URL to a paper/PDF — renders as a "Paper" icon link after the text
 export const newsItems: { date: string; text: string; link?: string; paper?: string }[] = [
-  // {
-  //   date: "2026.12",
-  //   text: "Dr.Nam presented at the Cochrane Colloquium, Kraków, Poland.",
-  //   link: "",
-  // },
+  {
+    date: "2026.12",
+    text: 'Dr. Nam presented at Cochrane Colloquium in Krakow, Poland titled "Can AI support risk of bias appraisal? Agreement with expert human judgements".',
+  },
   {
     date: "2026.10",
     text: "A full paper by Muhammad & Joel was published at the IEEE International Symposium on Emerging Metaverse (ISEMV), UCLan, Cyprus.",
