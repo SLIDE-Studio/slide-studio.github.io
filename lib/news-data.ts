@@ -7,7 +7,7 @@
 export const newsItems: { date: string; text: string; link?: string; paper?: string }[] = [
   {
     date: "2026.12",
-    text: 'Dr. Nam presented at Cochrane Colloquium in Krakow, Poland titled "Can AI support risk of bias appraisal? Agreement with expert human judgements".',
+    text: 'Dr. Nam authored one oral presentation and a workshop with the WHO at the Cochrane Colloquium in Krakow, Poland.',
     link: "https://colloquium-2026.cochrane.org",
   },
   {
